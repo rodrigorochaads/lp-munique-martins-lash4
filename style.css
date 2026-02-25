@@ -1,0 +1,308 @@
+/* RESET E VARIÁVEIS */
+:root {
+    --pink-light: #fdf5f5;
+    --pink-mid: #eabfcb;
+    --pink-dark: #c37b8b;
+    --beige: #f5ece5;
+    --black: #2c2c2c;
+    --white: #ffffff;
+    --font-heading: 'Playfair Display', serif;
+    --font-body: 'Montserrat', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-body);
+    color: var(--black);
+    background-color: var(--pink-light);
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: var(--font-heading);
+    color: var(--black);
+    margin-bottom: 1rem;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 4rem 0;
+}
+
+/* BOTÕES */
+.btn-primary {
+    display: inline-block;
+    background-color: var(--pink-dark);
+    color: var(--white);
+    padding: 1rem 2rem;
+    font-size: 1.1rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    text-decoration: none;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    text-align: center;
+    width: 100%;
+    max-width: 400px;
+}
+
+.btn-primary:hover {
+    background-color: #a86270;
+    transform: translateY(-3px);
+}
+
+.wpp-btn {
+    background-color: #25D366;
+}
+
+.wpp-btn:hover {
+    background-color: #1ebe57;
+}
+
+/* HERO SECTION */
+.hero {
+    background-color: var(--beige);
+    padding: 2rem 0;
+}
+
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 2rem;
+}
+
+.hero-text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.hero-text h1 {
+    font-size: 2.2rem;
+    line-height: 1.2;
+}
+
+.hero-text p {
+    font-size: 1.1rem;
+    margin-bottom: 1.5rem;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 10px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* CARDS PADRÃO */
+.target-audience .benefits-grid,
+.career-benefits .benefits-grid,
+.testimonials .testimonial-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.card, .testimonial-card {
+    background-color: var(--white);
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    border-top: 4px solid var(--pink-mid);
+}
+
+.testimonial-card p {
+    font-style: italic;
+    margin-bottom: 1rem;
+}
+
+.testimonial-card span {
+    font-weight: 700;
+    font-size: 0.9rem;
+    color: var(--pink-dark);
+}
+
+/* MÓDULOS */
+.modules {
+    background-color: var(--white);
+}
+
+.module-list {
+    list-style: none;
+    width: 100%;
+    text-align: left;
+}
+
+.module-list li {
+    padding: 1rem 0;
+    border-bottom: 1px solid var(--pink-mid);
+    font-size: 1.05rem;
+}
+
+.module-list li:last-child {
+    border-bottom: none;
+}
+
+/* INFORMAÇÕES E PREÇO */
+.course-info .info-box {
+    background-color: var(--beige);
+    padding: 2rem;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.price {
+    margin-top: 2rem;
+    padding-top: 2rem;
+    border-top: 1px solid var(--pink-dark);
+}
+
+.new-price {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--pink-dark);
+    line-height: 1;
+    margin: 0.5rem 0;
+}
+
+.cash-price {
+    font-weight: 600;
+}
+
+/* INSCRIÇÃO E GARANTIA */
+.signup {
+    text-align: center;
+}
+
+.signup h2, .signup p {
+    color: var(--white);
+}
+
+/* FAQ ACCORDION */
+.faq h2 {
+    text-align: center;
+}
+
+.accordion-item {
+    background-color: var(--white);
+    margin-bottom: 1rem;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    overflow: hidden;
+}
+
+.accordion-header {
+    width: 100%;
+    text-align: left;
+    padding: 1.5rem;
+    font-size: 1.1rem;
+    font-weight: 600;
+    font-family: var(--font-body);
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--black);
+    transition: background-color 0.3s ease;
+}
+
+.accordion-header:hover {
+    background-color: var(--pink-light);
+}
+
+.accordion-header::after {
+    content: '+';
+    font-size: 1.5rem;
+    color: var(--pink-dark);
+}
+
+.accordion-item.active .accordion-header::after {
+    content: '-';
+}
+
+.accordion-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease-out, padding 0.3s ease;
+    background-color: var(--white);
+    padding: 0 1.5rem;
+}
+
+.accordion-item.active .accordion-content {
+    padding: 0 1.5rem 1.5rem 1.5rem;
+}
+
+/* FOOTER */
+footer {
+    background-color: var(--black);
+    color: var(--white);
+    text-align: center;
+    padding: 1rem 0;
+}
+
+footer .container {
+    padding: 1rem 0;
+}
+
+/* ANIMAÇÕES */
+.section-animate {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.section-animate.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* MEDIA QUERIES (DESKTOP) */
+@media (min-width: 768px) {
+    .hero-content {
+        flex-direction: row;
+        text-align: left;
+        justify-content: space-between;
+    }
+    
+    .hero-text {
+        flex: 1;
+        align-items: flex-start;
+    }
+    
+    .hero-image {
+        flex: 1;
+        display: flex;
+        justify-content: flex-end;
+    }
+
+    .hero-text h1 {
+        font-size: 3rem;
+    }
+
+    .benefits-grid, .testimonial-grid {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .card, .testimonial-card {
+        flex: 1;
+        min-width: 250px;
+    }
+}
